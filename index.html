@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Camera com Stickers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📸 Studio de Foto & Vídeo</h1>
+
+  <section class="card">
+    <div class="controle">
+      <label for="modo">Modo:</label>
+      <select id="modo">
+        <option value="photo">📷 Foto</option>
+        <option value="video">🎥 Vídeo</option>
+      </select>
+      <button id="ligar">▶️ Ligar</button>
+      <button id="desligar">⏹️ Desligar</button>
+    </div>
+
+    <div class="controle">
+      <button id="tirar">📸 Tirar Foto</button>
+      <button id="gravar">⏺️ Iniciar Gravação</button>
+      <button id="parar" disabled>⏹️ Parar Gravação</button>
+    </div>
+
+    <div class="controle">
+      <button id="espelho">🔄 Espelho</button>
+      <button id="pb">🖤 P&B</button>
+      
+    </div>
+
+    <div class="controle">
+      <span>Adesivos:</span>
+      <button class="stickerBtn">😎</button>
+      <button class="stickerBtn">❤️</button>
+      <button class="stickerBtn">🎩</button>
+    </div>
+  </section>
+
+  <section class="card" id="previewCard">
+    <video id="video" autoplay playsinline muted style="display:none;"></video>
+    <canvas id="canvas"></canvas>
+    <div id="stickerLayer"></div>
+  </section>
+
+  <section class="card">
+    <a id="downloadLink" style="display:none;">⬇️ Baixar</a>
+    <span id="status"></span>
+  </section>
+
+<script src="script.js"></script>
+</body>
+</html>
